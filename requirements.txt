@@ -1,0 +1,15 @@
+numpy
+pandas
+requests
+httpx
+pydantic
+python-dotenv
+scikit-learn
+networkx
+geopandas
+shapely
+pyproj
+fastapi
+uvicorn
+pytest
+joblib

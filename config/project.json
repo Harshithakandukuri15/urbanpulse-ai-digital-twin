@@ -1,0 +1,9 @@
+{
+    "project_name": "UrbanPulse",
+    "version": "0.1.0",
+    "region": "Paris and Ile-de-France",
+    "timezone": "Europe/Paris",
+    "coordinate_system": "EPSG:4326",
+    "metric_coordinate_system": "EPSG:2154",
+    "paid_api_enabled": false
+}
