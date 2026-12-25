@@ -17,3 +17,10 @@ dist/
 *.pem
 *.key
 !**/.gitkeep
+
+# UrbanPulse generated and private artifacts
+frontend/public/demo/
+frontend/test-results/
+frontend/playwright-report/
+*.duckdb
+*.duckdb.wal
