@@ -171,6 +171,9 @@ function App(){
             <Metric label="Model MAE" value={f.mae}/>
             <Metric label="Model RMSE" value={f.rmse}/>
             <Metric label="Baseline MAE" value={f.baseline_mae}/>
+            <Metric label="Baseline RMSE" value={f.baseline_rmse}/>
+            <Metric label="RMSE improvement (%)"
+              value={100*(f.baseline_rmse-f.rmse)/f.baseline_rmse}/>
             <Metric label="Test observations" value={f.test_observations}/>
           </div>
           <Panel title="Held-out schedule activity">
@@ -216,7 +219,10 @@ function App(){
           <div className="metrics">
             <Metric label="Checks passed" value={e.checks_passed}/>
             <Metric label="Total checks" value={e.checks_total}/>
-            <Metric label="Beats baseline" value={e.model_beats_baseline?"Yes":"No"}/>
+            <Metric label="MAE beats baseline"
+              value={e.model_beats_baseline?"Yes":"No"}/>
+            <Metric label="RMSE improvement (%)"
+              value={100*(f.baseline_rmse-f.rmse)/f.baseline_rmse}/>
           </div>
           <Panel title="Validation results">
             {Object.entries(e.checks).map(([key,value])=>

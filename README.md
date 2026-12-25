@@ -94,3 +94,44 @@ No paid API services are required.
 Harshitha Kandukuri
 Data Engineering and Artificial Intelligence
 ESILV, Paris
+
+
+<!-- ENGINEERING_RESULTS_START -->
+
+## Verified Engineering Results
+
+| Capability | Result |
+|---|---:|
+| Valid transport stop coordinates | 53,708 |
+| Spatial grid cells | 4,980 |
+| Graph nodes | 35,594 |
+| Directed edges | 54,443 |
+| Scheduled connection occurrences | 13,818,108 |
+| Evaluation checks | 8/8 |
+| RMSE improvement over baseline | 11.74% |
+| MAE change versus baseline | +2.52% |
+
+See [Engineering Results](docs/engineering_results.md)
+for the full evaluation and limitations.
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[Official IDFM GTFS Archive] --> B[Ingestion and Integrity]
+    B --> C[DuckDB SQL Quality Pipeline]
+    C --> D[Parquet Silver Layer]
+    D --> E[GeoPandas Spatial Analytics]
+    D --> F[NetworkX Transport Graph]
+    D --> G[Gradient Boosting Model]
+    F --> H[Disruption Simulation]
+    E --> I[Evaluation and Monitoring]
+    G --> I
+    H --> I
+    I --> J[FastAPI REST Backend]
+    J --> K[React Analytics Dashboard]
+    I --> L[Aggregate Demo Export]
+    L --> M[Static Deployment Preparation]
+```
+
+<!-- ENGINEERING_RESULTS_END -->
