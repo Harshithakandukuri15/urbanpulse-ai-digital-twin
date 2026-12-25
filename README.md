@@ -135,3 +135,58 @@ flowchart TD
 ```
 
 <!-- ENGINEERING_RESULTS_END -->
+
+
+<!-- PUBLIC_SHOWCASE_START -->
+
+## Dashboard Showcase
+
+Seven analytical modules implemented using React,
+Recharts and FastAPI.
+
+The screenshots below show the recorded aggregate
+demonstration, not a live transport service.
+
+### Overview
+
+![Overview](docs/screenshots/01-overview.png)
+
+### Geospatial Intelligence
+
+![Geospatial](docs/screenshots/02-geospatial.png)
+
+### Transport Network
+
+![Network](docs/screenshots/03-network.png)
+
+### AI Forecasting
+
+![Forecasting](docs/screenshots/04-forecasting.png)
+
+### Disruption Simulation
+
+![Simulation](docs/screenshots/05-simulation.png)
+
+### Model Evaluation
+
+![Evaluation](docs/screenshots/06-evaluation.png)
+
+### System Monitoring
+
+![Monitoring](docs/screenshots/07-monitoring.png)
+
+## Data Attribution
+
+Source: Ile-de-France Mobilites.
+
+Official GTFS dataset acquired December 25, 2026.
+
+Licence: [Licence Mobilites](https://prim.iledefrance-mobilites.fr/en/licences).
+
+See [Data Attribution](docs/data_attribution.md)
+for publication scope and limitations.
+
+Raw data, generated databases and trained models
+are not included in this repository.
+
+<!-- PUBLIC_SHOWCASE_END -->

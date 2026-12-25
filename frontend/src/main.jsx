@@ -247,6 +247,18 @@ function App(){
           </Panel>
         </>}
       </>}
+
+      <div className="source-attribution"
+           id="urbanpulse-source-attribution">
+        Data source: Ile-de-France Mobilites |
+        GTFS snapshot acquired 25 December 2026 |
+        <a href="https://prim.iledefrance-mobilites.fr/en/licences"
+           target="_blank" rel="noreferrer">
+          Licence Mobilites
+        </a>
+        <p>Independent educational project.
+        Not an official IDFM transport service.</p>
+      </div>
     </main>
   </div>
 }

@@ -41,3 +41,16 @@ h1{font-size:24px}
 .hero h2{font-size:24px}
 header{flex-wrap:wrap}
 }
+
+.source-attribution{
+  margin-top:32px;
+  padding:18px 0;
+  border-top:1px solid #26354a;
+  color:#94a9c5;
+  font-size:12px;
+  line-height:1.8;
+}
+.source-attribution a{
+  color:#67e8f9;
+  margin-left:5px;
+}
