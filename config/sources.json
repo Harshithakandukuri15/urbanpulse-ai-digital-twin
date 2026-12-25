@@ -1,0 +1,19 @@
+{
+    "gtfs":  {
+                 "provider":  "Ile-de-France Mobilites",
+                 "dataset_id":  "offre-horaires-tc-gtfs-idfm",
+                 "catalog_url":  "https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/offre-horaires-tc-gtfs-idfm/records",
+                 "source_page":  "https://transport.data.gouv.fr/resources/80921",
+                 "license":  "Licence Mobilite",
+                 "timeout_seconds":  180,
+                 "maximum_download_mb":  1500,
+                 "maximum_uncompressed_mb":  10000,
+                 "required_files":  [
+                                        "agency.txt",
+                                        "stops.txt",
+                                        "routes.txt",
+                                        "trips.txt",
+                                        "stop_times.txt"
+                                    ]
+             }
+}
