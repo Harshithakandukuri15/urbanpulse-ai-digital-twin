@@ -13,3 +13,4 @@ fastapi
 uvicorn
 pytest
 joblib
+duckdb>=1.2,<2

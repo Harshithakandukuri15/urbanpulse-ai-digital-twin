@@ -1,0 +1,14 @@
+{
+    "engine": "DuckDB",
+    "memory_limit": "2GB",
+    "threads": 2,
+    "output_format": "parquet",
+    "compression": "zstd",
+    "required_tables": [
+        "agency",
+        "stops",
+        "routes",
+        "trips",
+        "stop_times"
+    ]
+}
